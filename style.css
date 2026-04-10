@@ -1,0 +1,44 @@
+@media (max-width: 780px){
+
+    nav{
+        background-color: #4CADBF;
+        font-size: 20px;
+        max-width: 780px;
+    }
+
+    nav ul{
+        list-style-type: none;
+        display: flex;
+        gap: 20px;
+        height: 8vh;
+        margin-left: 15%;
+    }
+
+    nav a{
+        text-decoration: none;
+        color: #FFF;
+    }
+
+    nav li{
+        margin-top: 20px;
+    }
+
+    #ingressos{
+        display: grid;
+    }
+
+    #ingressos img{
+        width: 200px;
+        height: 300px;
+        border-radius: 10px;
+        margin-left: 20%;
+    }
+
+    #ingressos button{
+        font-size: 15px;
+        margin-left: 28%;
+        background-color: #4CADBF;
+        color: #FFF;
+        border-radius: 5px;
+    }
+}
